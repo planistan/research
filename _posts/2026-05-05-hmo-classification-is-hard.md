@@ -427,6 +427,10 @@ Mental health, hospital discharge, learning disability, autism, substance misuse
 
 This is where Planistan can directly contribute.
 
+> **Try the experimental join (Greenwich pilot):**  
+> [Planning applications ↔ HMO licences](https://planistan.github.io/#/hmo/greenwich)  
+> Address-matched table of linked apps and licences (plus a rough council-spend signal where available). **Pilot-only, not complete, not proof of ownership or resident pathway.** Use it as a working example of how far public planning + licence data gets you — and where lineage still fails. The main planning explorer remains at [planistan.github.io](https://planistan.github.io/#/greenwich).
+
 Planning applications can reveal:
 
 - HMO conversions;
